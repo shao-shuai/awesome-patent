@@ -79,3 +79,4 @@ A curated list of good patent stuff.
 ## Paid Patent Tools
 - [Lex Machina](https://lexmachina.com/) - patent litigation, PTAB cases
 - [Clarivate Innovation](https://clarivate.com/) - previously Thomson Innovation
+- [IPtorch](https://iptorch.com/) - mechanical patent prior-art search, element-by-element claim charts, and free remote MCP connector (US 1976+ and EP 1978+)
